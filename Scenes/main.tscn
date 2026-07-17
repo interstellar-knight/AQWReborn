@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://d4j8a3kdg3vac"]
+
+[ext_resource type="Texture2D" uid="uid://dy0puk54vuobw" path="res://assets/sprites/bank-svgrepo-com.svg" id="1_bo1nx"]
+[ext_resource type="PackedScene" uid="uid://c8ko5rr2jxu0e" path="res://Scenes/characters/Player.tscn" id="1_jjgbg"]
+
+[node name="main" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(400, 100)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("1_bo1nx")
+
+[node name="Player" parent="." instance=ExtResource("1_jjgbg")]
+position = Vector2(89.699875, 62.700104)

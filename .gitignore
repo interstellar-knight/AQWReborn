@@ -1,0 +1,22 @@
+# Godot 4
+.godot/
+
+# Mono (ignore if you're using GDScript only)
+.mono/
+
+# Export files
+export.cfg
+export_presets.cfg
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temp
+*.tmp
